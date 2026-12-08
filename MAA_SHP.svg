@@ -1,0 +1,1077 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1600"
+   height="1000"
+   viewBox="0 0 1600 1000"
+   font-family="Arial, 'Liberation Sans', Helvetica, sans-serif"
+   version="1.1"
+   id="svg78"
+   sodipodi:docname="MAA_SHP.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <defs
+     id="defs78">
+    <linearGradient
+       id="swatch78"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop78" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="namedview78"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.747"
+     inkscape:cx="800.53548"
+     inkscape:cy="510.7095"
+     inkscape:window-width="1920"
+     inkscape:window-height="986"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="ajout" />
+  <title
+     id="title1">MAA SHP — Écran de réservation corrigé</title>
+  <desc
+     id="desc1">MAA SHP : écran de réservation corrigé.</desc>
+  <rect
+     id="fond"
+     width="1600"
+     height="1000"
+     fill="#F3F6FA" />
+  <g
+     id="entete"
+     inkscape:label="En-tête"
+     inkscape:groupmode="layer">
+    <rect
+       x="0"
+       y="0"
+       width="1600"
+       height="100"
+       rx="0"
+       fill="#FFFFFF"
+       id="rect1" />
+    <line
+       x1="0"
+       y1="100"
+       x2="1600"
+       y2="100"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="line1" />
+    <rect
+       x="32"
+       y="28"
+       width="44"
+       height="44"
+       rx="7.92"
+       fill="#153C55"
+       id="rect2" />
+    <text
+       x="54.0"
+       y="59.68"
+       font-size="27.28"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text2">M</text>
+    <text
+       x="89.2"
+       y="59.68"
+       font-size="26.4"
+       font-weight="bold"
+       fill="#153C55"
+       id="text3">MAA SHP</text>
+    <text
+       x="330"
+       y="67"
+       font-size="18"
+       font-weight="bold"
+       fill="#2458D3"
+       id="text4"
+       style="font-size:24px">Accueil</text>
+    <rect
+       x="330"
+       y="78"
+       width="73.5"
+       height="3"
+       rx="0"
+       fill="#2458D3"
+       id="rect4" />
+    <text
+       x="450"
+       y="67"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text5"
+       style="font-size:24px">Produits</text>
+    <text
+       x="580"
+       y="67"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text6"
+       style="font-size:24px">Catégories</text>
+    <text
+       x="730"
+       y="67"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text7"
+       style="font-size:24px">Services</text>
+    <text
+       x="850"
+       y="67"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text8"
+       style="font-size:24px">Mon compte</text>
+    <rect
+       x="1060"
+       y="25"
+       width="240"
+       height="50"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="1.5"
+       id="rect8" />
+    <text
+       x="1076"
+       y="56"
+       font-size="17"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text9">Rechercher un produit</text>
+    <circle
+       cx="1272"
+       cy="48"
+       r="8"
+       fill="none"
+       stroke="#153C55"
+       stroke-width="2.2"
+       id="circle9" />
+    <line
+       x1="1278"
+       y1="54"
+       x2="1285"
+       y2="61"
+       stroke="#153C55"
+       stroke-width="2.4"
+       stroke-linecap="round"
+       id="line9" />
+    <rect
+       x="1320"
+       y="25"
+       width="248"
+       height="50"
+       rx="8"
+       fill="#153C55"
+       id="rect9" />
+    <text
+       x="1444"
+       y="56"
+       font-size="18"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text10">Panier · 5 articles</text>
+  </g>
+  <g
+     id="titre"
+     inkscape:label="Titre et étapes"
+     inkscape:groupmode="layer">
+    <text
+       x="32"
+       y="150"
+       font-size="34"
+       font-weight="bold"
+       fill="#153C55"
+       id="text11">Réserver des produits pour un retrait en magasin</text>
+    <circle
+       cx="44"
+       cy="192"
+       r="13"
+       fill="#153C55"
+       id="circle11" />
+    <path
+       d="M38 192 L42 197 L50 187"
+       fill="none"
+       stroke="#FFFFFF"
+       stroke-width="2.6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path11" />
+    <text
+       x="68"
+       y="198"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text12">Produits</text>
+    <circle
+       cx="312"
+       cy="192"
+       r="13"
+       fill="#2458D3"
+       id="circle12" />
+    <text
+       x="312"
+       y="198"
+       font-size="16"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text13">2</text>
+    <text
+       x="336"
+       y="198"
+       font-size="18"
+       font-weight="bold"
+       fill="#2458D3"
+       id="text14">Panier</text>
+    <circle
+       cx="580"
+       cy="192"
+       r="13"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="2"
+       id="circle14" />
+    <text
+       x="580"
+       y="198"
+       font-size="16"
+       font-weight="bold"
+       fill="#536B7D"
+       text-anchor="middle"
+       id="text15">3</text>
+    <text
+       x="604"
+       y="198"
+       font-size="18"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text16">Retrait</text>
+    <circle
+       cx="848"
+       cy="192"
+       r="13"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="2"
+       id="circle16" />
+    <text
+       x="848"
+       y="198"
+       font-size="16"
+       font-weight="bold"
+       fill="#536B7D"
+       text-anchor="middle"
+       id="text17">4</text>
+    <text
+       x="872"
+       y="198"
+       font-size="18"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text18">Confirmation</text>
+  </g>
+  <g
+     id="ajout"
+     inkscape:label="Ajouter un produit"
+     inkscape:groupmode="layer">
+    <rect
+       x="46.725571"
+       y="235.7095"
+       width="1100"
+       height="170"
+       rx="14"
+       fill="#ffffff"
+       stroke="#cfdce6"
+       stroke-width="1.5"
+       id="rect18" />
+    <rect
+       x="559.45349"
+       y="299.74402"
+       width="47.979858"
+       height="49.318546"
+       rx="7.9966431"
+       fill="#ffffff"
+       stroke="#7a8fa0"
+       stroke-width="1.52014"
+       id="rect38-7-5" />
+    <text
+       x="56"
+       y="262"
+       font-size="24"
+       font-weight="bold"
+       fill="#153C55"
+       id="text19">Ajouter un produit</text>
+    <text
+       x="56"
+       y="292"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       id="text20">Produit</text>
+    <text
+       x="560"
+       y="292"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       id="text21">Quantité</text>
+    <rect
+       x="56"
+       y="300"
+       width="460"
+       height="48"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="1.5"
+       id="rect21" />
+    <text
+       x="72"
+       y="330.0"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text22">Casque USB — 180 DH</text>
+    <path
+       d="M482 321.0 L490 329.0 L498 321.0"
+       fill="none"
+       stroke="#153C55"
+       stroke-width="2.2"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path22" />
+    <rect
+       x="651.75"
+       y="428.75"
+       width="48"
+       height="48"
+       rx="8"
+       fill="#ffffff"
+       stroke="#7a8fa0"
+       stroke-width="1.5"
+       id="rect38-1" />
+    <rect
+       x="608"
+       y="300"
+       width="64"
+       height="48"
+       rx="0"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="1.5"
+       id="rect23" />
+    <text
+       x="640"
+       y="332"
+       font-size="20"
+       font-weight="bold"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text23">2</text>
+    <line
+       x1="687"
+       y1="324"
+       x2="705"
+       y2="324"
+       stroke="#153C55"
+       stroke-width="2.6"
+       stroke-linecap="round"
+       id="line24" />
+    <rect
+       x="870"
+       y="300"
+       width="238"
+       height="48"
+       rx="8"
+       fill="#2458D3"
+       id="rect25" />
+    <text
+       x="989.0"
+       y="330.3"
+       font-size="18"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text25">Ajouter au panier</text>
+    <circle
+       cx="64"
+       cy="375"
+       r="7"
+       fill="#1B6B3A"
+       id="circle25" />
+    <text
+       x="80"
+       y="381"
+       font-size="17"
+       font-weight="bold"
+       fill="#1B6B3A"
+       id="text26">En stock · 5 disponibles (maximum 5 par commande)</text>
+    <rect
+       x="672.45349"
+       y="298.32501"
+       width="47.979858"
+       height="49.318546"
+       rx="7.9966431"
+       fill="#ffffff"
+       stroke="#7a8fa0"
+       stroke-width="1.52014"
+       id="rect38-7" />
+    <line
+       x1="789.29999"
+       y1="452.29999"
+       x2="807.29999"
+       y2="452.29999"
+       stroke="#153c55"
+       stroke-width="2.6"
+       stroke-linecap="round"
+       id="line22" />
+    <line
+       x1="685.9613"
+       y1="324.34818"
+       x2="703.9613"
+       y2="324.34818"
+       stroke="#153c55"
+       stroke-width="2.6"
+       stroke-linecap="round"
+       id="line22-2" />
+    <line
+       x1="576.02557"
+       y1="324.34818"
+       x2="594.02557"
+       y2="324.34818"
+       stroke="#153c55"
+       stroke-width="2.6"
+       stroke-linecap="round"
+       id="line22-6" />
+  </g>
+  <g
+     id="panier"
+     inkscape:label="Panier"
+     inkscape:groupmode="layer">
+    <rect
+       x="32"
+       y="410"
+       width="1100"
+       height="250"
+       rx="14"
+       fill="#FFFFFF"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="rect26" />
+    <text
+       x="56"
+       y="447"
+       font-size="24"
+       font-weight="bold"
+       fill="#153C55"
+       id="text27">Votre panier</text>
+    <rect
+       x="56"
+       y="462"
+       width="1052"
+       height="34"
+       rx="4"
+       fill="#E8EFF6"
+       id="rect27" />
+    <text
+       x="72"
+       y="485"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       id="text28">Produit</text>
+    <text
+       x="640"
+       y="485"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text29">Quantité</text>
+    <text
+       x="820"
+       y="485"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text30">Prix unitaire</text>
+    <text
+       x="1090"
+       y="485"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       text-anchor="end"
+       id="text31">Sous-total</text>
+    <rect
+       x="68"
+       y="506"
+       width="56"
+       height="56"
+       rx="8"
+       fill="#E8EFF6"
+       id="rect31" />
+    <path
+       d="M82 536 L82 530 A14 14 0 0 1 110 530 L110 536"
+       fill="none"
+       stroke="#2458D3"
+       stroke-width="5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path31" />
+    <rect
+       x="78"
+       y="534"
+       width="10"
+       height="18"
+       rx="4"
+       fill="#2458D3"
+       id="rect32" />
+    <rect
+       x="104"
+       y="534"
+       width="10"
+       height="18"
+       rx="4"
+       fill="#2458D3"
+       id="rect33" />
+    <text
+       x="142"
+       y="530"
+       font-size="20"
+       font-weight="bold"
+       fill="#153C55"
+       id="text33">Casque USB</text>
+    <text
+       x="142"
+       y="554"
+       font-size="16"
+       font-weight="normal"
+       fill="#2458D3"
+       text-decoration="underline"
+       id="text34">Voir le détail</text>
+    <text
+       x="640"
+       y="542"
+       font-size="20"
+       font-weight="normal"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text35">2</text>
+    <text
+       x="820"
+       y="542"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text36">180 DH</text>
+    <text
+       x="1090"
+       y="542"
+       font-size="19"
+       font-weight="bold"
+       fill="#153C55"
+       text-anchor="end"
+       id="text37">360 DH</text>
+    <line
+       x1="56"
+       y1="570"
+       x2="1108"
+       y2="570"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="line37" />
+    <rect
+       x="68"
+       y="578"
+       width="56"
+       height="56"
+       rx="8"
+       fill="#E8EFF6"
+       id="rect37" />
+    <rect
+       x="82"
+       y="586"
+       width="28"
+       height="40"
+       rx="4"
+       fill="#F2CB77"
+       stroke="#153C55"
+       stroke-width="2"
+       id="rect38" />
+    <line
+       x1="88"
+       y1="586"
+       x2="88"
+       y2="626"
+       stroke="#153C55"
+       stroke-width="2"
+       id="line38" />
+    <line
+       x1="94"
+       y1="600"
+       x2="104"
+       y2="600"
+       stroke="#153C55"
+       stroke-width="2"
+       id="line39" />
+    <line
+       x1="94"
+       y1="607"
+       x2="104"
+       y2="607"
+       stroke="#153C55"
+       stroke-width="2"
+       id="line40" />
+    <line
+       x1="94"
+       y1="614"
+       x2="104"
+       y2="614"
+       stroke="#153C55"
+       stroke-width="2"
+       id="line41" />
+    <text
+       x="142"
+       y="602"
+       font-size="20"
+       font-weight="bold"
+       fill="#153C55"
+       id="text41">Carnet A4</text>
+    <text
+       x="142"
+       y="626"
+       font-size="16"
+       font-weight="normal"
+       fill="#2458D3"
+       text-decoration="underline"
+       id="text42">Voir le détail</text>
+    <text
+       x="640"
+       y="614"
+       font-size="20"
+       font-weight="normal"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text43">3</text>
+    <text
+       x="820"
+       y="614"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       text-anchor="middle"
+       id="text44">25 DH</text>
+    <text
+       x="1090"
+       y="614"
+       font-size="19"
+       font-weight="bold"
+       fill="#153C55"
+       text-anchor="end"
+       id="text45">75 DH</text>
+  </g>
+  <g
+     id="retrait"
+     inkscape:label="Retrait et erreur"
+     inkscape:groupmode="layer">
+    <rect
+       x="32"
+       y="675"
+       width="1100"
+       height="295"
+       rx="14"
+       fill="#FFFFFF"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="rect45" />
+    <text
+       x="56"
+       y="712"
+       font-size="24"
+       font-weight="bold"
+       fill="#153C55"
+       id="text46">Informations de retrait</text>
+    <text
+       x="56"
+       y="744"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       id="text47">Nom</text>
+    <text
+       x="580"
+       y="744"
+       font-size="16"
+       font-weight="bold"
+       fill="#153C55"
+       id="text48">Point de retrait</text>
+    <rect
+       x="56"
+       y="752"
+       width="500"
+       height="44"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="1.5"
+       id="rect48" />
+    <text
+       x="72"
+       y="780.0"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text49">Alex Exemple</text>
+    <rect
+       x="580"
+       y="752"
+       width="528"
+       height="44"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#7A8FA0"
+       stroke-width="1.5"
+       id="rect49" />
+    <text
+       x="596"
+       y="780.0"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text50">MAA SHP — Centre</text>
+    <path
+       d="M1074 771.0 L1082 779.0 L1090 771.0"
+       fill="none"
+       stroke="#153C55"
+       stroke-width="2.2"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path50" />
+    <circle
+       cx="84"
+       cy="842"
+       r="12"
+       fill="#B42318"
+       id="circle50" />
+    <text
+       x="84"
+       y="847.4"
+       font-size="18.0"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text51">!</text>
+    <text
+       x="108"
+       y="849"
+       font-size="19"
+       font-weight="bold"
+       fill="#B42318"
+       id="text52">Le créneau « Demain · 10 h – 12 h » n’est plus disponible.</text>
+    <text
+       x="108"
+       y="876"
+       font-size="17"
+       font-weight="normal"
+       fill="#153C55"
+       id="text53">Vos informations et votre panier sont conservés. Choisissez un autre créneau :</text>
+    <rect
+       x="80"
+       y="894"
+       width="316"
+       height="44"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#2458D3"
+       stroke-width="2"
+       id="rect53" />
+    <text
+       x="238"
+       y="922"
+       font-size="17"
+       font-weight="bold"
+       fill="#2458D3"
+       text-anchor="middle"
+       id="text54">Demain · 14 h – 16 h</text>
+    <rect
+       x="416"
+       y="894"
+       width="316"
+       height="44"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#2458D3"
+       stroke-width="2"
+       id="rect54" />
+    <text
+       x="574"
+       y="922"
+       font-size="17"
+       font-weight="bold"
+       fill="#2458D3"
+       text-anchor="middle"
+       id="text55">Demain · 16 h – 18 h</text>
+    <rect
+       x="752"
+       y="894"
+       width="316"
+       height="44"
+       rx="8"
+       fill="#FFFFFF"
+       stroke="#2458D3"
+       stroke-width="2"
+       id="rect55" />
+    <text
+       x="910"
+       y="922"
+       font-size="17"
+       font-weight="bold"
+       fill="#2458D3"
+       text-anchor="middle"
+       id="text56">26/11 · 10 h – 12 h</text>
+  </g>
+  <g
+     id="recap"
+     inkscape:label="Récapitulatif"
+     inkscape:groupmode="layer">
+    <rect
+       x="1160"
+       y="225"
+       width="408"
+       height="745"
+       rx="14"
+       fill="#FFFFFF"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="rect56" />
+    <text
+       x="1184"
+       y="264"
+       font-size="24"
+       font-weight="bold"
+       fill="#153C55"
+       id="text57">Récapitulatif</text>
+    <text
+       x="1184"
+       y="302"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text58">5 articles · 2 produits</text>
+    <line
+       x1="1184"
+       y1="322"
+       x2="1544"
+       y2="322"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="line58" />
+    <text
+       x="1184"
+       y="350"
+       font-size="17"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text59">Montant réservé</text>
+    <text
+       x="1184"
+       y="410"
+       font-size="56"
+       font-weight="bold"
+       fill="#153C55"
+       id="text60">435 DH</text>
+    <text
+       x="1184"
+       y="442"
+       font-size="17"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text61">Retrait en magasin</text>
+    <text
+       x="1184"
+       y="466"
+       font-size="17"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text62">Aucun paiement en ligne</text>
+    <line
+       x1="1184"
+       y1="490"
+       x2="1544"
+       y2="490"
+       stroke="#CFDCE6"
+       stroke-width="1.5"
+       id="line62" />
+    <text
+       x="1184"
+       y="518"
+       font-size="17"
+       font-weight="bold"
+       fill="#153C55"
+       id="text63">Lieu et créneau</text>
+    <text
+       x="1184"
+       y="546"
+       font-size="18"
+       font-weight="normal"
+       fill="#153C55"
+       id="text64">MAA SHP — Centre</text>
+    <path
+       d="M1196 562 L1208 584 L1184 584 Z"
+       fill="#B42318"
+       id="path64" />
+    <text
+       x="1196"
+       y="581"
+       font-size="13"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text65">!</text>
+    <text
+       x="1220"
+       y="580"
+       font-size="18"
+       font-weight="bold"
+       fill="#B42318"
+       id="text66">Demain · 10 h – 12 h</text>
+    <text
+       x="1220"
+       y="602"
+       font-size="16"
+       font-weight="normal"
+       fill="#B42318"
+       id="text67">Créneau indisponible : à changer</text>
+    <rect
+       x="1184"
+       y="624"
+       width="360"
+       height="82"
+       rx="8"
+       fill="#E8EFF6"
+       id="rect67" />
+    <circle
+       cx="1210"
+       cy="652"
+       r="12"
+       fill="#153C55"
+       id="circle67" />
+    <text
+       x="1210"
+       y="657.4"
+       font-size="18.0"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text68">i</text>
+    <text
+       x="1232"
+       y="658"
+       font-size="17"
+       font-weight="normal"
+       fill="#153C55"
+       id="text69">Votre réservation n’est prise en</text>
+    <text
+       x="1232"
+       y="682"
+       font-size="17"
+       font-weight="normal"
+       fill="#153C55"
+       id="text70">compte qu’après confirmation.</text>
+    <rect
+       x="1184"
+       y="730"
+       width="360"
+       height="56"
+       rx="8"
+       fill="#E6EBF0"
+       id="rect70" />
+    <text
+       x="1364.0"
+       y="764.65"
+       font-size="19"
+       font-weight="bold"
+       fill="#5B6B7A"
+       text-anchor="middle"
+       id="text71">Confirmer la réservation</text>
+    <text
+       x="1196"
+       y="816.05"
+       font-size="13.5"
+       font-weight="bold"
+       fill="#FFFFFF"
+       text-anchor="middle"
+       id="text72">i</text>
+    <rect
+       x="1186.3387"
+       y="809.45251"
+       width="358"
+       height="46"
+       rx="8"
+       fill="#ffffff"
+       stroke="#b42318"
+       stroke-width="2"
+       id="rect74" />
+    <text
+       x="1339.7827"
+       y="852.62579"
+       font-size="17.316px"
+       font-weight="bold"
+       fill="#b42318"
+       text-anchor="middle"
+       id="text75"
+       transform="scale(1.0185912,0.98174817)"
+       style="stroke-width:1.01859">Annuler la réservation</text>
+    <text
+       x="1184"
+       y="938"
+       font-size="16"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text76">Une confirmation vous sera demandée</text>
+    <text
+       x="1184"
+       y="958"
+       font-size="16"
+       font-weight="normal"
+       fill="#536B7D"
+       id="text77">avant toute annulation.</text>
+  </g>
+  <text
+     x="32"
+     y="992"
+     font-size="16"
+     font-weight="normal"
+     fill="#536B7D"
+     id="text78">MAA SHP · Démonstration pédagogique · Retrait gratuit · Données fictives · Aucun stock ni paiement réel</text>
+  <metadata
+     id="metadata78">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MjZlM2FiNy0zMDBhLTRmNDItOGE3OC1mNTU5NjgwOWZkZmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMMSjBqbFzS+9fK4mcGydyMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphMzQ4MzlkNC0xMTljLTRiOTctOTQ3NC1hMzZmODFmMzU5NjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNokNk8JdGvOVD+acSaDZMqLQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzyMFqiXcICs073PoFXlrS3764Vz6jADeBi5rwOy/ruykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGvrBCF7cBEH76Vk7wBUcGAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGPC8ug6b1TqeUKRTcz8CWgqK+BCgjYzzIoPH8ZJCXqdZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTWGZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYyNmUzYWI3LTMwMGEtNGY0Mi04YTc4LWY1NTk2ODA5ZmRmYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRkODhjYjAzLWMxMjItNDQ1ZC04OTRlLTdhYzZmMWQ5MTM4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDPIwWqJdwgKzTvc+gVeWtLfvrhXPqMAN4GLmvA7L+u7KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqLF0Nc9WeEldnzN/c3FqX8rieTlVJjS/wr6VevL95HqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggQY/Rd9Pcin24MCxHS6TUtJstwp1TeTPDBKT6bE7b0Ox0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDt2EVqMOtHRftH6SdPGeoUNJGFs1ElqKWFsf2PF4mi/FWLPDdZ7BGQveLWKhi0KfJfwLyRGFwQJy8esoOX636Y=</c2pa:manifest>
+  </metadata>
+</svg>
